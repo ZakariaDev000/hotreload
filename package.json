@@ -1,0 +1,26 @@
+{
+  "name": "hotreload",
+  "version": "1.0.0",
+  "description": "Universal hot reload for any process. Like nodemon but for everything.",
+  "main": "dist/index.js",
+  "bin": {
+    "hotreload": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "hot-reload",
+    "watch",
+    "nodemon",
+    "cli",
+    "devtools"
+  ],
+  "author": "Zakaria Kone",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^6.0.2"
+  }
+}
